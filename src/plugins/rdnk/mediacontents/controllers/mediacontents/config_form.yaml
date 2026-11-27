@@ -1,0 +1,10 @@
+name: MediaContents
+form: $/rdnk/mediacontents/models/contentsimages/fields.yaml
+modelClass: Rdnk\MediaContents\Models\ContentsImages
+defaultRedirect: rdnk/mediacontents/mediacontents
+create:
+    redirect: 'rdnk/mediacontents/mediacontents/update/:id'
+    redirectClose: rdnk/mediacontents/mediacontents
+update:
+    redirect: rdnk/mediacontents/mediacontents
+    redirectClose: rdnk/mediacontents/mediacontents

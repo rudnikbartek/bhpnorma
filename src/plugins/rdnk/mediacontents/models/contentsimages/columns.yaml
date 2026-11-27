@@ -1,0 +1,5 @@
+columns:
+    name:
+        label: Nazwa
+        type: text
+        searchable: true

@@ -1,0 +1,11 @@
+.DS_Store
+.env
+src/storage/logs/*
+src/storage/framework/cache/*
+src/storage/framework/sessions/*
+src/storage/framework/views/*
+src/storage/cms/cache/*
+src/storage/cms/combiner/*
+src/storage/cms/twig/*
+src/storage/db/*
+!src/storage/**/.gitkeep

@@ -1,0 +1,132 @@
+fields:
+    name:
+        label: Nazwa
+        oc.commentPosition: ''
+        span: auto
+        type: text
+        comment: 'Nazwa obrazka'
+    images:
+        label: Obrazy
+        oc.commentPosition: ''
+        mode: image
+        useCaption: true
+        comment: 'Obrazek o minimalnej szerokości 1920px  i proporcjach 4:1 - dla BANERU lub o proporcjach 1:1 i min. wymiarze 1080px dla boxów reklamowych'
+        thumbOptions:
+            mode: crop
+            offset:
+                - 0
+                - 0
+            quality: 90
+            sharpen: 0
+            interlace: false
+            extension: auto
+        span: auto
+        type: fileupload
+
+
+    is_banner:
+        label: "Jest banerem"
+        span: left
+        comment: 'Zaznacz jeśli ma się wyświetlić jako pojedynczy banner'
+        type: switch
+        default: true
+        trigger:
+            action: empty
+            field: is_box
+            condition: checked
+
+    is_box:
+        label: "Jest boxem"
+        span: left
+        comment: 'Zaznacz jeśli ma się wyświetlić jako grupa boxów reklamowych'
+        type: switch
+        default: false
+        trigger:
+            action: empty
+            field: is_banner
+            condition: checked
+
+    description:
+        label: Opis
+        size: small
+        oc.commentPosition: ''
+        span: full
+        type: textarea
+tabs:
+    fields:
+
+        published:
+            tab: 'Ustawienia'
+            label: "Opublikowane"
+            span: left
+            type: checkbox
+
+        published_from:
+            tab: 'Ustawienia'
+            label: "Opublikowane od"
+            span: left
+            cssClass: checkbox-align
+            type: datepicker
+            mode: datetime
+            trigger:
+                action: enable
+                field: published
+                condition: checked
+
+        published_to:
+            tab: 'Ustawienia'
+            label: "Opublikowane do"
+            span: left
+            cssClass: checkbox-align
+            type: datepicker
+            mode: datetime
+            trigger:
+                action: enable
+                field: published
+                condition: checked
+
+        is_category:
+            tab: 'Ustawienia'
+            label: "Przypisz do kategorii"
+            span: left
+            type: checkbox
+
+        is_post:
+            tab: 'Ustawienia'
+            label: "Przypisz do postu"
+            span: left
+            type: checkbox
+
+        is_page:
+            tab: 'Ustawienia'
+            label: "Przypisz do strony"
+            span: left
+            type: checkbox
+
+        is_static_page:
+            tab: 'Ustawienia'
+            label: "Przypisz do strony statycznej"
+            span: left
+            type: checkbox
+
+        pages:
+            label: 'Przypisane strony'
+            oc.commentPosition: ''
+            span: full
+            type: checkboxlist
+            tab: Główne
+        static_pages:
+            label: 'Przypisane strony Statycznej'
+            oc.commentPosition: ''
+            span: full
+            type: checkboxlist
+            tab: Statyczne
+
+        categories:
+            label: 'Przypisane kategorie'
+            type: partial
+            tab: Kategorie
+        posts:
+            label: 'Przypisane posty'
+            type: partial
+            tab: Posty

@@ -1,0 +1,11 @@
+plugin:
+    name: 'rdnk.mediacontents::lang.plugin.name'
+    description: 'rdnk.mediacontents::lang.plugin.description'
+    author: Rdnk
+    icon: oc-icon-image
+    homepage: ''
+navigation:
+    media-contents:
+        label: Media
+        url: rdnk/mediacontents/mediacontents
+        icon: icon-image

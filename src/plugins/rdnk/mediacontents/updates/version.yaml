@@ -1,0 +1,11 @@
+1.0.1:
+    - 'Initialize plugin.'
+1.0.2:
+    - 'Created table rdnk_mediacontents_images'
+    - builder_table_create_rdnk_mediacontents_images.php
+1.0.3:
+    - 'Created table rdnk_mediacontents_category_images'
+    - builder_table_create_rdnk_mediacontents_category_images.php
+1.0.4:
+    - 'Updated table rdnk_mediacontents_images'
+    - builder_table_update_rdnk_mediacontents_images.php

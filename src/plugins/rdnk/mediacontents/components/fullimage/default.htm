@@ -1,0 +1,18 @@
+{% if image %}
+
+	<section class="{% if hide_xs %} hidden-xs {% endif %}banner bg-parallax banner-blog" style="background-image: url({{ image.path | resize(1920, 480, { mode: 'crop', quality: '80', extension: 'jpg' }) }});">
+
+	    <div class="container">
+	        <div class="banner-content text-center">
+	            {% if image.title %}
+	            	<h2 class="page-title">{{image.title}}</h2>
+	            {% endif %}
+	            {% if image.description %}	
+	            <div class="breadcrumbs">
+	                <span>{{image.description}}</span>
+	            </div>
+	            {% endif %}
+	        </div>
+	    </div>
+	</section>
+{% endif %}	

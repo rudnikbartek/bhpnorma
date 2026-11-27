@@ -1,0 +1,29 @@
+# ===================================
+#  Relation Behavior Config
+# ===================================
+
+categories:
+    label: Kategorie
+    list: $/rainlab/blog/models/category/columns.yaml
+    form: $/rainlab/blog/models/category/fields.yaml
+    deferredBinding: true    
+    manage:
+        context: relation
+        showSearch: true
+        showSorting: true
+        recordsPerPage: 10    
+    view:
+        toolbarButtons: Add|Remove    
+
+posts:
+    label: Posty
+    list: $/rainlab/blog/models/post/columns.yaml
+    form: $/rainlab/blog/models/post/fields.yaml
+    deferredBinding: true    
+    manage:
+        context: relation
+        showSearch: true
+        showSorting: true
+        recordsPerPage: 10    
+    view:
+        toolbarButtons: Add|Remove
