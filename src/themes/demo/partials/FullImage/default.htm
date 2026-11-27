@@ -1,0 +1,23 @@
+
+{% if image %}
+
+<section class="page-header page-header-modern page-header-background page-header-background-md py-5 overlay overlay-color-dark overlay-show overlay-op-3" style="background-image: url('{{ image.path | resize(1920, 480, { mode: 'crop', quality: '80', extension: 'jpg' }) }}');">
+    <div class="container">
+        <div class="row">
+            <div class="col-sm-12 order-2 order-sm-1 align-self-center p-static py-5 my-5">
+                {% if image.title %}
+                <div class="overflow-hidden pb-2">
+                    <h1 class="text-10 appear-animation" data-appear-animation="fadeInUpShorter" data-appear-animation-delay="300">{{image.title}}</h1>
+                </div>
+                {% endif %}
+	            {% if image.description %}	
+                <div class="appear-animation" data-appear-animation="fadeInUpShorter" data-appear-animation-delay="400">
+                    <span class="sub-title text-4 mt-4">{{image.description}}</span>
+                </div>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endif %}

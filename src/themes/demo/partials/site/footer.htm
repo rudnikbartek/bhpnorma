@@ -1,0 +1,88 @@
+<div class="container">
+        {% if this.theme.footer_label_ribbon %}
+        <div class="footer-ribbon">
+            <span>{{this.theme.footer_label_ribbon}}</span>
+        </div>
+        {% endif %}
+        <div class="row py-5 my-4">
+            <div class="col-md-3 col-lg-3 mb-4 mb-lg-0">
+                <h5 class="text-3 mb-3">{{this.theme.footer_title}}</h5>
+                <p class="pr-1">{{this.theme.footer_description}}</p>
+            </div>
+            <div class="col-md-3 col-lg-3 mb-4 mb-md-0">
+                <div class="contact-details">
+                    <h5 class="text-3 mb-3">Siedziba firmy:</h5>
+                    <ul class="list list-icons list-icons-lg">
+                        <li class="mb-1"><i class="far fa-dot-circle text-color-primary"></i><p class="m-0">
+                            {% if this.theme.footer_addressline_1 %}{{this.theme.footer_addressline_1}} {% endif %}
+                            {% if this.theme.footer_addressline_2 %}<br>{{this.theme.footer_addressline_2}} {% endif %}
+                            {% if this.theme.footer_addressline_3 %}<br>{{this.theme.footer_addressline_3}} {% endif %}
+                        </p></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-md-3 col-lg-3 mb-4 mb-md-0">
+                    <div class="contact-details">
+                        <h5 class="text-3 mb-3">Dane kontaktowe</h5>
+                        <ul class="list list-icons list-icons-lg">
+                                <li class="mb-1"><i class="fab fa-whatsapp text-color-primary"></i><p class="m-0">
+                                        {% if this.theme.footer_phone_1 %}<a href="tel:{{this.theme.footer_phone_1}}">{{this.theme.footer_phone_1}}</a> {% endif %}
+                                        {% if this.theme.footer_phone_2 %}, <a href="tel:{{this.theme.footer_phone_2}}">{{this.theme.footer_phone_2}}</a> {% endif %}
+                                        {% if this.theme.footer_phone_3 %}<br><a href="tel:{{this.theme.footer_phone_3}}">{{this.theme.footer_phone_3}}</a> {% endif %}
+                                        {% if this.theme.footer_phone_4 %}, <a href="tel:{{this.theme.footer_phone_4}}">{{this.theme.footer_phone_4}}</a> {% endif %}
+                                        {% if this.theme.footer_phone_5 %}<br><a href="tel:{{this.theme.footer_phone_5}}">{{this.theme.footer_phone_5}}</a> {% endif %}
+                                        {% if this.theme.footer_phone_6 %}, <a href="tel:{{this.theme.footer_phone_6}}">{{this.theme.footer_phone_6}}</a> {% endif %}
+        
+                                </p></li>
+                            <li class="mb-1"><i class="far fa-envelope text-color-primary"></i><p class="m-0">
+                                    {% if this.theme.footer_mail_1 %}<a href="mailto:{{this.theme.footer_mail_1}}">{{this.theme.footer_mail_1}}</a> {% endif %}
+                                    {% if this.theme.footer_mail_2 %}, <a href="mailto:{{this.theme.footer_mail_2}}">{{this.theme.footer_mail_2}}</a> {% endif %}
+                            </p></li>
+                        </ul>
+                    </div>
+                </div>
+            {% for item in footerMenu.menuItems %}
+            <div class="col-md-3 col-lg-3">
+                <h5 class="text-3 mb-3">{{item.title}}</h5>
+                    {% for subitem in item.items %}
+                    <a href="{{subitem.url}}">{{subitem.title}}</a><br>
+                    {% endfor %}
+            </div>
+            {% endfor %}
+
+        </div>
+    </div>
+    
+    <div class="footer-copyright">
+        <div class="container py-2">
+            <div class="row py-4">
+                <div class="col-lg-1 d-flex align-items-center justify-content-center justify-content-lg-start mb-2 mb-lg-0">
+                    <a href="//rdnk.pl" class="logo pr-0 pr-lg-3">
+                        RDNK.PL
+                    </a>
+                </div>
+                <div class="col-lg-7 d-flex align-items-center justify-content-center justify-content-lg-start mb-4 mb-lg-0">
+                    <p>BHP Norma © Copyright 2018. Wszelkie prawa zastrzeżone.</p>
+                </div>
+                <div class="col-lg-4 d-flex align-items-center justify-content-center justify-content-lg-end">
+                    <nav id="sub-menu">
+                        <ul>
+                            <li><i class="fas fa-angle-right"></i><a href="/kontakt" class="ml-1 text-decoration-none"> Kontakt</a></li>
+                                {% if this.theme.social_f %}
+                                <li class="social-icons-facebook"><a href="{{this.theme.social_f}}" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a></li>
+                                {% endif %}
+                                {% if this.theme.social_t %}
+                                <li class="social-icons-twitter"><a href="{{this.theme.social_t}}" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a></li>
+                                {% endif %}
+                                {% if this.theme.social_l %}
+                                <li class="social-icons-linkedin"><a href="{{this.theme.social_l}}" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a></li>
+                                {% endif %}
+                                {% if this.theme.social_g %}
+                                <li class="social-icons-googleplus"><a href="{{this.theme.social_g}}" target="_blank" title="Google+"><i class="fab fa-googleplus"></i></a></li>
+                                {% endif %}
+                            </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </div>

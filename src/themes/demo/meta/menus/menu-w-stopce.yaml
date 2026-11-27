@@ -1,0 +1,133 @@
+name: 'menu w stopce'
+items:
+    -
+        title: Polecane
+        nesting: ''
+        type: header
+        url: ''
+        code: ''
+        reference: ''
+        cmsPage: ''
+        replace: ''
+        viewBag:
+            isHidden: '0'
+            cssClass: ''
+            isExternal: '0'
+        items:
+            -
+                title: 'Centralny Instytut Ochrony Pracy'
+                nesting: ''
+                type: url
+                url: 'http://www.ciop.pl/'
+                code: ''
+                reference: ''
+                cmsPage: ''
+                replace: ''
+                viewBag:
+                    isHidden: '0'
+                    cssClass: ''
+                    isExternal: '0'
+            -
+                title: 'Państwowa Inspekcja Pracy'
+                nesting: ''
+                type: url
+                url: 'http://www.pip.gov.pl/'
+                code: ''
+                reference: ''
+                cmsPage: ''
+                replace: ''
+                viewBag:
+                    isHidden: '0'
+                    cssClass: ''
+                    isExternal: '0'
+            -
+                title: 'Główny Inspektorat Sanitarny'
+                nesting: ''
+                type: url
+                url: 'http://www.gis.gov.pl/'
+                code: ''
+                reference: ''
+                cmsPage: ''
+                replace: ''
+                viewBag:
+                    isHidden: '0'
+                    cssClass: ''
+                    isExternal: '0'
+            -
+                title: 'Państwowa Straż Pożarna'
+                nesting: ''
+                type: url
+                url: 'http://www.straz.gov.pl/'
+                code: ''
+                reference: ''
+                cmsPage: ''
+                replace: ''
+                viewBag:
+                    isHidden: '0'
+                    cssClass: ''
+                    isExternal: '0'
+            -
+                title: 'Inspektorat Transportu Drogowego'
+                nesting: ''
+                type: url
+                url: 'http://gitd.gov.pl/'
+                code: ''
+                reference: ''
+                cmsPage: ''
+                replace: ''
+                viewBag:
+                    isHidden: '0'
+                    cssClass: ''
+                    isExternal: '0'
+            -
+                title: 'Urząd Dozoru Technicznego'
+                nesting: ''
+                type: url
+                url: 'http://www.udt.gov.pl/'
+                code: ''
+                reference: ''
+                cmsPage: ''
+                replace: ''
+                viewBag:
+                    isHidden: '0'
+                    cssClass: ''
+                    isExternal: '0'
+            -
+                title: 'Sejm Rzeczypospolitej Polskiej'
+                nesting: ''
+                type: url
+                url: 'http://www.sejm.gov.pl/'
+                code: ''
+                reference: ''
+                cmsPage: ''
+                replace: ''
+                viewBag:
+                    isHidden: '0'
+                    cssClass: ''
+                    isExternal: '0'
+            -
+                title: 'Atest - ochrona pracy'
+                nesting: ''
+                type: url
+                url: 'http://www.atest.com.pl//'
+                code: ''
+                reference: ''
+                cmsPage: ''
+                replace: ''
+                viewBag:
+                    isHidden: '0'
+                    cssClass: ''
+                    isExternal: '0'
+            -
+                title: 'Czasopismo Promotor'
+                nesting: ''
+                type: url
+                url: 'https://promotor.elamed.pl/'
+                code: ''
+                reference: ''
+                cmsPage: ''
+                replace: ''
+                viewBag:
+                    isHidden: '0'
+                    cssClass: ''
+                    isExternal: '0'

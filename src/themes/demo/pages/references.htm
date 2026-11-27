@@ -1,0 +1,40 @@
+title = "Referencje"
+url = "/referencje"
+layout = "default"
+
+[FullImage]
+pageDepend = 1
+pageName = "references"
+
+==
+
+{% component 'FullImage' %}
+
+                    <div class="container">
+    
+                        <div class="row">
+                            <div class="col py-4">
+<div class="row">
+{% for reference in this.theme.reference_list %}
+<div class="col-lg-3 mb-4">
+    <a class="lightbox" href="{{reference.image|media}}" data-plugin-options="{'type':'image'}">
+    <span class="thumb-info thumb-info-no-borders thumb-info-no-borders-rounded thumb-info-centered-info thumb-info-hide-info-hover">
+        <span class="thumb-info-wrapper">
+            <img src="{{ reference.image|media | resize(480, 480, { mode: 'crop', quality: '80', extension: 'jpg' }) }}" class="img-fluid" alt="">
+            <span class="thumb-info-title">
+                <span class="thumb-info-inner">{{ reference.title }}</span>
+                {% if reference.subtitle %}
+                <span class="thumb-info-type">{{reference.subtitle}}</span>
+                {% endif %}
+            </span>
+        </span>
+    </span>
+    </a>
+</div>
+{% endfor %}
+</div>
+
+</div>
+</div>
+
+</div>

@@ -1,0 +1,78 @@
+name: 'menu główne'
+items:
+    -
+        title: 'O Firmie'
+        nesting: '0'
+        type: static-page
+        url: ''
+        code: ''
+        reference: o-firmie
+        cmsPage: ''
+        replace: '0'
+        viewBag:
+            isHidden: '0'
+            cssClass: ''
+            isExternal: '0'
+    -
+        title: Szkolenia
+        nesting: '0'
+        type: static-page
+        url: ''
+        code: ''
+        reference: szkolenia-bhp-i-ppoz
+        cmsPage: ''
+        replace: '0'
+        viewBag:
+            isHidden: '0'
+            cssClass: ''
+            isExternal: '0'
+    -
+        title: 'Forma szkoleń'
+        nesting: '0'
+        type: static-page
+        url: ''
+        code: ''
+        reference: forma-szkolen
+        cmsPage: ''
+        replace: '0'
+        viewBag:
+            isHidden: '0'
+            cssClass: ''
+            isExternal: '0'
+    -
+        title: 'Obsługa i doradztwo'
+        nesting: '0'
+        type: static-page
+        url: ''
+        code: ''
+        reference: nadzor-i-doradztwo-bhp-i-ppoz
+        cmsPage: ''
+        replace: '0'
+        viewBag:
+            isHidden: '0'
+            cssClass: ''
+            isExternal: '0'
+    -
+        title: Kontakt
+        nesting: '0'
+        type: static-page
+        url: ''
+        code: ''
+        reference: kontakt
+        cmsPage: ''
+        replace: '0'
+        viewBag:
+            isHidden: '0'
+            cssClass: ''
+            isExternal: '0'
+    -
+        title: 'Klauzula informacyjna RODO'
+        nesting: '0'
+        type: static-page
+        code: ''
+        reference: klauzula-informacyjna
+        replace: '0'
+        viewBag:
+            isHidden: '0'
+            cssClass: ''
+            isExternal: '0'

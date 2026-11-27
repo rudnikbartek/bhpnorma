@@ -1,0 +1,200 @@
+name: BHPNORMA
+description: ''
+author: RDNK
+homepage: 'http://rdnk.pl'
+code: ''
+form:
+  fields:
+    logo:
+      label: Logo
+      type: fileupload
+      mode: image
+      imageHeight: 181
+      imageWidth: 1080
+      description: Obrazek LOGO w formacie png minimum 181 x 1080
+      thumbOptions:
+          mode: crop
+          offset:
+              - 0
+              - 0
+          quality: 90
+          sharpen: 0
+          interlace: false
+          extension: auto
+    home_section:
+      type: section
+      label: Strona główna - ustawienia
+      comment: W tej części definiujemy podstawowe informacje widoczne na stronie głównej.
+        
+    home_slider_section:
+      type: section
+      span: left
+      label: Strona główna - slider
+    home_about_section:
+      type: section
+      span: right
+      label: Strona główna - o firmie      
+    home_slider:
+      type: repeater
+      span: left
+      comment: Elementy widoczne na stronie głównej w formie przesuwanego slidera.
+      form:
+        fields:
+          title:
+            label: Tytuł
+            type: text
+          subtitle:
+            label: Podtytuł
+            type: text     
+          description:
+            label: Opis
+            type: text
+          image:
+            label: Obraz w tle
+            type: mediafinder
+            span: auto
+            mode: image
+            imageWidth: 300
+          url_1_text:
+            label: Pierwszy link - opis
+            type: text
+            span: left
+          url_2_text:
+            label: Drugi link - opis
+            type: text
+            span: right
+          url_1_url:
+            label: Pierwszy link - url
+            type: text
+            span: left
+          url_2_url:
+            label: Drugi link - url
+            type: text
+            span: right
+    home_about_title:
+      label: O firmie - tytuł
+      type: text
+      span: right
+    home_about_subtitle:
+      label: O firmie - podtytuł
+      type: text
+      span: right
+    home_about_text:
+      label: Krótki opis o firmie
+      type: textarea
+      span: right
+      size: small
+    home_about_link_text:
+      label: Link pod opisem - opis
+      type: text
+      span: right
+    home_about_link_url:
+      label: Link pod opisem - url
+      type: text
+      span: right
+    home_about_right_title:
+      label: Tytuł po prawej
+      type: text
+      span: right
+    home_about_icons:
+      type: repeater
+      label: ikony po prawej
+      span: right
+      comment: Elementy widoczne na stronie głównej w formie ikon przy opisie firmy.
+      form:
+        fields:
+          icon:
+            label: Kod ikony
+            type: text
+          description:
+            label: Opis
+            type: text         
+    footer_section:
+      type: section
+      label: Stopka - ustawienia
+      comment: W tej części definiujemy podstawowe informacje widoczne w stopce.
+    footer_label_ribbon:
+      type: text
+      label: Opis na naklejce
+    footer_title:
+      type: text
+      label: Tytuł po lewej
+    footer_description:
+      type: textarea
+      size: small
+      label: Opis pod tytułem
+    footer_addressline_1:
+      type: text
+      label: Adres linia 1
+    footer_addressline_2:
+      type: text
+      label: Adres linia 2
+    footer_addressline_3:
+      type: text
+      label: Adres linia 3
+    footer_phone_1:
+      type: text
+      label: Telefon 1
+    footer_phone_2:
+      type: text
+      label: Telefon 2
+    footer_phone_3:
+      type: text
+      label: Telefon 3
+    footer_phone_4:
+      type: text
+      label: Telefon 4
+    footer_phone_5:
+      type: text
+      label: Telefon 5
+    footer_phone_6:
+      type: text
+      label: Telefon 6
+    footer_mail_1:
+      type: text
+      label: Mail 1
+    footer_mail_2:
+      type: text
+      label: Mail 2
+
+    social_section:
+      type: section
+      label: Linki do stron społecznościowych
+    social_f:
+      type: text
+      label: Facebook
+      span: left
+    social_t:
+      type: text
+      label: Twitter
+      span: right
+    social_l:
+      type: text
+      label: LinkedIn
+      span: left
+    social_g:
+      type: text
+      label: Google+
+      span: right
+    reference_section:
+      type: section
+      label: Referencje
+      comment: W tej części definiujemy referencje
+    reference_list:
+      type: repeater
+      span: full
+      comment: Elementy widoczne na stronie referencji
+      form:
+        fields:
+          title:
+            label: Tytuł
+            type: text
+          subtitle:
+            label: Podtytuł
+            type: text     
+          image:
+            label: Obraz referencji
+            type: mediafinder
+            span: auto
+            mode: image
+            imageWidth: 300    

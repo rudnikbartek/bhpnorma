@@ -1,0 +1,17 @@
+/* Add here all your CSS customizations */
+
+#header .header-nav.header-nav-links.header-nav-light-text nav > ul > li > a, #header .header-nav.header-nav-line.header-nav-light-text nav > ul > li > a 
+{
+        color: #333
+}
+
+
+
+#header .header-nav.header-nav-links.header-nav-light-text nav > ul > li:hover > a, #header .header-nav.header-nav-line.header-nav-light-text nav > ul > li:hover > a 
+{
+        color: #ffc107
+}
+
+#header.header-effect-shrink .header-logo {
+    top: -5px;
+}
